@@ -1,0 +1,654 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Srishti Agarwal | Personal Portfolio</title>
+    <!-- Google Fonts Imports -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Yeseva+One&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Cinzel+Decorative:wght@400;700&family=Cinzel:wght@400..900&family=Bodoni+Moda:ital,wght@0,400..900;1,400..900&family=Prata&family=Instrument+Serif:ital,wght@0,400;1,400&family=Almendra:ital,wght@0,400;0,700;1,400;1,700&family=Herr+Von+Muellerhoff&family=Pinyon+Script&family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Italiana&family=Sacramento&family=Playball&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Transparent Glass Navigation Bar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-logo">s.a.</div>
+        <div class="nav-links">
+            <a href="#hero-section" class="nav-link active">About</a>
+            <a href="#bookshelf-section" class="nav-link">Bookshelf</a>
+            <a href="#crochet-section" class="nav-link">Crochet</a>
+            <a href="#creative-section" class="nav-link">Creative Works</a>
+            <a href="#todo-section" class="nav-link">To-Do</a>
+        </div>
+    </nav>
+
+    <!-- 1. Hero Section -->
+    <section class="section hero-section" id="hero-section">
+        <!-- SVG Left Ivy Vines -->
+        <div class="vines-container left-vines">
+            <svg viewBox="0 0 160 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <!-- Main thick stem from top -->
+                <path d="M30,0 Q20,60 25,130 Q18,200 28,270 Q15,350 22,430 Q12,510 20,590 Q10,670 18,760 Q8,830 15,900" stroke="#5C7A4A" stroke-width="2" stroke-linecap="round" fill="none"/>
+                <!-- Secondary stem branching right -->
+                <path d="M30,0 Q55,30 80,20 Q110,10 140,5" stroke="#5C7A4A" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+                <!-- Short tendrils -->
+                <path d="M25,130 Q45,120 60,110" stroke="#5C7A4A" stroke-width="1" stroke-linecap="round" fill="none"/>
+                <path d="M28,270 Q50,265 70,250" stroke="#5C7A4A" stroke-width="1" stroke-linecap="round" fill="none"/>
+                <path d="M22,430 Q42,425 60,415" stroke="#5C7A4A" stroke-width="1" stroke-linecap="round" fill="none"/>
+                <path d="M20,590 Q35,585 55,575" stroke="#5C7A4A" stroke-width="1" stroke-linecap="round" fill="none"/>
+
+                <!-- Dense ivy cluster at the top - large leaves along top stem -->
+                <!-- Ivy leaf: lobed, 3-point style -->
+                <g transform="translate(70,5) rotate(-20)" opacity="0.95">
+                    <path d="M0,0 C-8,-12 -18,-10 -14,0 C-18,10 -8,12 0,0 Z" fill="#3D6B35"/>
+                    <path d="M0,0 C8,-12 18,-10 14,0 C18,10 8,12 0,0 Z" fill="#4A7A42"/>
+                    <path d="M0,0 C-3,14 2,18 6,12 C10,18 12,10 0,0 Z" fill="#3D6B35"/>
+                    <line x1="0" y1="0" x2="0" y2="12" stroke="#6B9B5A" stroke-width="0.6"/>
+                </g>
+                <g transform="translate(100,8) rotate(15)" opacity="0.9">
+                    <path d="M0,0 C-8,-12 -18,-10 -14,0 C-18,10 -8,12 0,0 Z" fill="#4A7A42"/>
+                    <path d="M0,0 C8,-12 18,-10 14,0 C18,10 8,12 0,0 Z" fill="#5A8A50"/>
+                    <path d="M0,0 C-3,14 2,18 6,12 C10,18 12,10 0,0 Z" fill="#4A7A42"/>
+                    <line x1="0" y1="0" x2="0" y2="12" stroke="#6B9B5A" stroke-width="0.6"/>
+                </g>
+                <g transform="translate(130,12) rotate(30)" opacity="0.88">
+                    <path d="M0,0 C-8,-12 -18,-10 -14,0 C-18,10 -8,12 0,0 Z" fill="#3D6B35"/>
+                    <path d="M0,0 C8,-12 18,-10 14,0 C18,10 8,12 0,0 Z" fill="#4A7A42"/>
+                    <path d="M0,0 C-3,14 2,18 6,12 C10,18 12,10 0,0 Z" fill="#56885A"/>
+                    <line x1="0" y1="0" x2="0" y2="12" stroke="#6B9B5A" stroke-width="0.6"/>
+                </g>
+                <g transform="translate(50,18) rotate(-40)" opacity="0.92">
+                    <path d="M0,0 C-8,-12 -18,-10 -14,0 C-18,10 -8,12 0,0 Z" fill="#5A8A50"/>
+                    <path d="M0,0 C8,-12 18,-10 14,0 C18,10 8,12 0,0 Z" fill="#3D6B35"/>
+                    <path d="M0,0 C-3,14 2,18 6,12 C10,18 12,10 0,0 Z" fill="#4A7A42"/>
+                    <line x1="0" y1="0" x2="0" y2="12" stroke="#6B9B5A" stroke-width="0.6"/>
+                </g>
+                <g transform="translate(150,3) rotate(-10)" opacity="0.85">
+                    <path d="M0,0 C-8,-12 -18,-10 -14,0 C-18,10 -8,12 0,0 Z" fill="#4A7A42"/>
+                    <path d="M0,0 C8,-12 18,-10 14,0 C18,10 8,12 0,0 Z" fill="#5A8A50"/>
+                    <path d="M0,0 C-3,14 2,18 6,12 C10,18 12,10 0,0 Z" fill="#3D6B35"/>
+                    <line x1="0" y1="0" x2="0" y2="12" stroke="#6B9B5A" stroke-width="0.6"/>
+                </g>
+                <g transform="translate(20,25) rotate(10)" opacity="0.9">
+                    <path d="M0,0 C-8,-12 -18,-10 -14,0 C-18,10 -8,12 0,0 Z" fill="#4A7A42"/>
+                    <path d="M0,0 C8,-12 18,-10 14,0 C18,10 8,12 0,0 Z" fill="#3D6B35"/>
+                    <path d="M0,0 C-3,14 2,18 6,12 C10,18 12,10 0,0 Z" fill="#5A8A50"/>
+                    <line x1="0" y1="0" x2="0" y2="12" stroke="#6B9B5A" stroke-width="0.6"/>
+                </g>
+
+                <!-- Leaves cascading along the main stem -->
+                <g transform="translate(60,112) rotate(-35)" opacity="0.9">
+                    <path d="M0,0 C-9,-13 -20,-11 -15,0 C-20,11 -9,13 0,0 Z" fill="#4A7A42"/>
+                    <path d="M0,0 C9,-13 20,-11 15,0 C20,11 9,13 0,0 Z" fill="#3D6B35"/>
+                    <path d="M0,0 C-3,15 2,20 7,14 C11,20 13,11 0,0 Z" fill="#4A7A42"/>
+                    <line x1="0" y1="0" x2="0" y2="14" stroke="#6B9B5A" stroke-width="0.6"/>
+                </g>
+                <g transform="translate(5,148) rotate(25)" opacity="0.88">
+                    <path d="M0,0 C-9,-13 -20,-11 -15,0 C-20,11 -9,13 0,0 Z" fill="#5A8A50"/>
+                    <path d="M0,0 C9,-13 20,-11 15,0 C20,11 9,13 0,0 Z" fill="#4A7A42"/>
+                    <path d="M0,0 C-3,15 2,20 7,14 C11,20 13,11 0,0 Z" fill="#3D6B35"/>
+                    <line x1="0" y1="0" x2="0" y2="14" stroke="#6B9B5A" stroke-width="0.6"/>
+                </g>
+                <g transform="translate(72,255) rotate(-20)" opacity="0.87">
+                    <path d="M0,0 C-9,-13 -20,-11 -15,0 C-20,11 -9,13 0,0 Z" fill="#3D6B35"/>
+                    <path d="M0,0 C9,-13 20,-11 15,0 C20,11 9,13 0,0 Z" fill="#5A8A50"/>
+                    <path d="M0,0 C-3,15 2,20 7,14 C11,20 13,11 0,0 Z" fill="#4A7A42"/>
+                    <line x1="0" y1="0" x2="0" y2="14" stroke="#6B9B5A" stroke-width="0.6"/>
+                </g>
+                <g transform="translate(8,290) rotate(40)" opacity="0.85">
+                    <path d="M0,0 C-9,-13 -20,-11 -15,0 C-20,11 -9,13 0,0 Z" fill="#4A7A42"/>
+                    <path d="M0,0 C9,-13 20,-11 15,0 C20,11 9,13 0,0 Z" fill="#3D6B35"/>
+                    <path d="M0,0 C-3,15 2,20 7,14 C11,20 13,11 0,0 Z" fill="#56885A"/>
+                    <line x1="0" y1="0" x2="0" y2="14" stroke="#6B9B5A" stroke-width="0.6"/>
+                </g>
+                <g transform="translate(62,415) rotate(-30)" opacity="0.83">
+                    <path d="M0,0 C-9,-13 -20,-11 -15,0 C-20,11 -9,13 0,0 Z" fill="#5A8A50"/>
+                    <path d="M0,0 C9,-13 20,-11 15,0 C20,11 9,13 0,0 Z" fill="#4A7A42"/>
+                    <path d="M0,0 C-3,15 2,20 7,14 C11,20 13,11 0,0 Z" fill="#3D6B35"/>
+                    <line x1="0" y1="0" x2="0" y2="14" stroke="#6B9B5A" stroke-width="0.6"/>
+                </g>
+                <g transform="translate(5,450) rotate(15)" opacity="0.82">
+                    <path d="M0,0 C-9,-13 -20,-11 -15,0 C-20,11 -9,13 0,0 Z" fill="#3D6B35"/>
+                    <path d="M0,0 C9,-13 20,-11 15,0 C20,11 9,13 0,0 Z" fill="#5A8A50"/>
+                    <path d="M0,0 C-3,15 2,20 7,14 C11,20 13,11 0,0 Z" fill="#4A7A42"/>
+                    <line x1="0" y1="0" x2="0" y2="14" stroke="#6B9B5A" stroke-width="0.6"/>
+                </g>
+                <g transform="translate(58,578) rotate(-15)" opacity="0.8">
+                    <path d="M0,0 C-9,-13 -20,-11 -15,0 C-20,11 -9,13 0,0 Z" fill="#4A7A42"/>
+                    <path d="M0,0 C9,-13 20,-11 15,0 C20,11 9,13 0,0 Z" fill="#3D6B35"/>
+                    <path d="M0,0 C-3,15 2,20 7,14 C11,20 13,11 0,0 Z" fill="#56885A"/>
+                    <line x1="0" y1="0" x2="0" y2="14" stroke="#6B9B5A" stroke-width="0.6"/>
+                </g>
+                <g transform="translate(8,612) rotate(35)" opacity="0.78">
+                    <path d="M0,0 C-9,-13 -20,-11 -15,0 C-20,11 -9,13 0,0 Z" fill="#5A8A50"/>
+                    <path d="M0,0 C9,-13 20,-11 15,0 C20,11 9,13 0,0 Z" fill="#4A7A42"/>
+                    <path d="M0,0 C-3,15 2,20 7,14 C11,20 13,11 0,0 Z" fill="#3D6B35"/>
+                    <line x1="0" y1="0" x2="0" y2="14" stroke="#6B9B5A" stroke-width="0.6"/>
+                </g>
+                <g transform="translate(22,745) rotate(20)" opacity="0.72">
+                    <path d="M0,0 C-9,-13 -20,-11 -15,0 C-20,11 -9,13 0,0 Z" fill="#4A7A42"/>
+                    <path d="M0,0 C9,-13 20,-11 15,0 C20,11 9,13 0,0 Z" fill="#3D6B35"/>
+                    <path d="M0,0 C-3,15 2,20 7,14 C11,20 13,11 0,0 Z" fill="#56885A"/>
+                    <line x1="0" y1="0" x2="0" y2="14" stroke="#6B9B5A" stroke-width="0.6"/>
+                </g>
+            </svg>
+        </div>
+
+        <!-- SVG Right Ivy Vines -->
+        <div class="vines-container right-vines">
+            <svg viewBox="0 0 160 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <!-- Main thick stem from top right -->
+                <path d="M130,0 Q140,60 135,130 Q142,200 132,270 Q145,350 138,430 Q148,510 140,590 Q150,670 142,760 Q152,830 145,900" stroke="#5C7A4A" stroke-width="2" stroke-linecap="round" fill="none"/>
+                <!-- Secondary stem branching left -->
+                <path d="M130,0 Q105,30 80,20 Q50,10 20,5" stroke="#5C7A4A" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+                <!-- Short tendrils -->
+                <path d="M135,130 Q115,120 100,110" stroke="#5C7A4A" stroke-width="1" stroke-linecap="round" fill="none"/>
+                <path d="M132,270 Q110,265 90,250" stroke="#5C7A4A" stroke-width="1" stroke-linecap="round" fill="none"/>
+                <path d="M138,430 Q118,425 100,415" stroke="#5C7A4A" stroke-width="1" stroke-linecap="round" fill="none"/>
+                <path d="M140,590 Q125,585 105,575" stroke="#5C7A4A" stroke-width="1" stroke-linecap="round" fill="none"/>
+
+                <!-- Dense ivy cluster at top - along top stem -->
+                <g transform="translate(90,5) rotate(20)" opacity="0.95">
+                    <path d="M0,0 C-8,-12 -18,-10 -14,0 C-18,10 -8,12 0,0 Z" fill="#3D6B35"/>
+                    <path d="M0,0 C8,-12 18,-10 14,0 C18,10 8,12 0,0 Z" fill="#4A7A42"/>
+                    <path d="M0,0 C-3,14 2,18 6,12 C10,18 12,10 0,0 Z" fill="#3D6B35"/>
+                    <line x1="0" y1="0" x2="0" y2="12" stroke="#6B9B5A" stroke-width="0.6"/>
+                </g>
+                <g transform="translate(60,8) rotate(-15)" opacity="0.9">
+                    <path d="M0,0 C-8,-12 -18,-10 -14,0 C-18,10 -8,12 0,0 Z" fill="#4A7A42"/>
+                    <path d="M0,0 C8,-12 18,-10 14,0 C18,10 8,12 0,0 Z" fill="#5A8A50"/>
+                    <path d="M0,0 C-3,14 2,18 6,12 C10,18 12,10 0,0 Z" fill="#4A7A42"/>
+                    <line x1="0" y1="0" x2="0" y2="12" stroke="#6B9B5A" stroke-width="0.6"/>
+                </g>
+                <g transform="translate(30,12) rotate(-30)" opacity="0.88">
+                    <path d="M0,0 C-8,-12 -18,-10 -14,0 C-18,10 -8,12 0,0 Z" fill="#3D6B35"/>
+                    <path d="M0,0 C8,-12 18,-10 14,0 C18,10 8,12 0,0 Z" fill="#4A7A42"/>
+                    <path d="M0,0 C-3,14 2,18 6,12 C10,18 12,10 0,0 Z" fill="#56885A"/>
+                    <line x1="0" y1="0" x2="0" y2="12" stroke="#6B9B5A" stroke-width="0.6"/>
+                </g>
+                <g transform="translate(110,18) rotate(40)" opacity="0.92">
+                    <path d="M0,0 C-8,-12 -18,-10 -14,0 C-18,10 -8,12 0,0 Z" fill="#5A8A50"/>
+                    <path d="M0,0 C8,-12 18,-10 14,0 C18,10 8,12 0,0 Z" fill="#3D6B35"/>
+                    <path d="M0,0 C-3,14 2,18 6,12 C10,18 12,10 0,0 Z" fill="#4A7A42"/>
+                    <line x1="0" y1="0" x2="0" y2="12" stroke="#6B9B5A" stroke-width="0.6"/>
+                </g>
+                <g transform="translate(10,3) rotate(10)" opacity="0.85">
+                    <path d="M0,0 C-8,-12 -18,-10 -14,0 C-18,10 -8,12 0,0 Z" fill="#4A7A42"/>
+                    <path d="M0,0 C8,-12 18,-10 14,0 C18,10 8,12 0,0 Z" fill="#5A8A50"/>
+                    <path d="M0,0 C-3,14 2,18 6,12 C10,18 12,10 0,0 Z" fill="#3D6B35"/>
+                    <line x1="0" y1="0" x2="0" y2="12" stroke="#6B9B5A" stroke-width="0.6"/>
+                </g>
+                <g transform="translate(140,25) rotate(-10)" opacity="0.9">
+                    <path d="M0,0 C-8,-12 -18,-10 -14,0 C-18,10 -8,12 0,0 Z" fill="#4A7A42"/>
+                    <path d="M0,0 C8,-12 18,-10 14,0 C18,10 8,12 0,0 Z" fill="#3D6B35"/>
+                    <path d="M0,0 C-3,14 2,18 6,12 C10,18 12,10 0,0 Z" fill="#5A8A50"/>
+                    <line x1="0" y1="0" x2="0" y2="12" stroke="#6B9B5A" stroke-width="0.6"/>
+                </g>
+
+                <!-- Leaves cascading down the right stem -->
+                <g transform="translate(100,112) rotate(35)" opacity="0.9">
+                    <path d="M0,0 C-9,-13 -20,-11 -15,0 C-20,11 -9,13 0,0 Z" fill="#4A7A42"/>
+                    <path d="M0,0 C9,-13 20,-11 15,0 C20,11 9,13 0,0 Z" fill="#3D6B35"/>
+                    <path d="M0,0 C-3,15 2,20 7,14 C11,20 13,11 0,0 Z" fill="#4A7A42"/>
+                    <line x1="0" y1="0" x2="0" y2="14" stroke="#6B9B5A" stroke-width="0.6"/>
+                </g>
+                <g transform="translate(155,148) rotate(-25)" opacity="0.88">
+                    <path d="M0,0 C-9,-13 -20,-11 -15,0 C-20,11 -9,13 0,0 Z" fill="#5A8A50"/>
+                    <path d="M0,0 C9,-13 20,-11 15,0 C20,11 9,13 0,0 Z" fill="#4A7A42"/>
+                    <path d="M0,0 C-3,15 2,20 7,14 C11,20 13,11 0,0 Z" fill="#3D6B35"/>
+                    <line x1="0" y1="0" x2="0" y2="14" stroke="#6B9B5A" stroke-width="0.6"/>
+                </g>
+                <g transform="translate(88,255) rotate(20)" opacity="0.87">
+                    <path d="M0,0 C-9,-13 -20,-11 -15,0 C-20,11 -9,13 0,0 Z" fill="#3D6B35"/>
+                    <path d="M0,0 C9,-13 20,-11 15,0 C20,11 9,13 0,0 Z" fill="#5A8A50"/>
+                    <path d="M0,0 C-3,15 2,20 7,14 C11,20 13,11 0,0 Z" fill="#4A7A42"/>
+                    <line x1="0" y1="0" x2="0" y2="14" stroke="#6B9B5A" stroke-width="0.6"/>
+                </g>
+                <g transform="translate(152,290) rotate(-40)" opacity="0.85">
+                    <path d="M0,0 C-9,-13 -20,-11 -15,0 C-20,11 -9,13 0,0 Z" fill="#4A7A42"/>
+                    <path d="M0,0 C9,-13 20,-11 15,0 C20,11 9,13 0,0 Z" fill="#3D6B35"/>
+                    <path d="M0,0 C-3,15 2,20 7,14 C11,20 13,11 0,0 Z" fill="#56885A"/>
+                    <line x1="0" y1="0" x2="0" y2="14" stroke="#6B9B5A" stroke-width="0.6"/>
+                </g>
+                <g transform="translate(98,415) rotate(30)" opacity="0.83">
+                    <path d="M0,0 C-9,-13 -20,-11 -15,0 C-20,11 -9,13 0,0 Z" fill="#5A8A50"/>
+                    <path d="M0,0 C9,-13 20,-11 15,0 C20,11 9,13 0,0 Z" fill="#4A7A42"/>
+                    <path d="M0,0 C-3,15 2,20 7,14 C11,20 13,11 0,0 Z" fill="#3D6B35"/>
+                    <line x1="0" y1="0" x2="0" y2="14" stroke="#6B9B5A" stroke-width="0.6"/>
+                </g>
+                <g transform="translate(155,450) rotate(-15)" opacity="0.82">
+                    <path d="M0,0 C-9,-13 -20,-11 -15,0 C-20,11 -9,13 0,0 Z" fill="#3D6B35"/>
+                    <path d="M0,0 C9,-13 20,-11 15,0 C20,11 9,13 0,0 Z" fill="#5A8A50"/>
+                    <path d="M0,0 C-3,15 2,20 7,14 C11,20 13,11 0,0 Z" fill="#4A7A42"/>
+                    <line x1="0" y1="0" x2="0" y2="14" stroke="#6B9B5A" stroke-width="0.6"/>
+                </g>
+                <g transform="translate(102,578) rotate(15)" opacity="0.8">
+                    <path d="M0,0 C-9,-13 -20,-11 -15,0 C-20,11 -9,13 0,0 Z" fill="#4A7A42"/>
+                    <path d="M0,0 C9,-13 20,-11 15,0 C20,11 9,13 0,0 Z" fill="#3D6B35"/>
+                    <path d="M0,0 C-3,15 2,20 7,14 C11,20 13,11 0,0 Z" fill="#56885A"/>
+                    <line x1="0" y1="0" x2="0" y2="14" stroke="#6B9B5A" stroke-width="0.6"/>
+                </g>
+                <g transform="translate(152,612) rotate(-35)" opacity="0.78">
+                    <path d="M0,0 C-9,-13 -20,-11 -15,0 C-20,11 -9,13 0,0 Z" fill="#5A8A50"/>
+                    <path d="M0,0 C9,-13 20,-11 15,0 C20,11 9,13 0,0 Z" fill="#4A7A42"/>
+                    <path d="M0,0 C-3,15 2,20 7,14 C11,20 13,11 0,0 Z" fill="#3D6B35"/>
+                    <line x1="0" y1="0" x2="0" y2="14" stroke="#6B9B5A" stroke-width="0.6"/>
+                </g>
+                <g transform="translate(138,745) rotate(-20)" opacity="0.72">
+                    <path d="M0,0 C-9,-13 -20,-11 -15,0 C-20,11 -9,13 0,0 Z" fill="#4A7A42"/>
+                    <path d="M0,0 C9,-13 20,-11 15,0 C20,11 9,13 0,0 Z" fill="#3D6B35"/>
+                    <path d="M0,0 C-3,15 2,20 7,14 C11,20 13,11 0,0 Z" fill="#56885A"/>
+                    <line x1="0" y1="0" x2="0" y2="14" stroke="#6B9B5A" stroke-width="0.6"/>
+                </g>
+            </svg>
+        </div>
+
+        <!-- Vines at the bottom of the section -->
+        <div class="bottom-vines">
+            <svg viewBox="0 0 1200 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M0,90 Q300,40 600,80 T1200,60" stroke="#7A8F75" stroke-width="2.5" stroke-linecap="round"/>
+                <path d="M50,100 Q400,60 800,90 T1150,80" stroke="#6C7F67" stroke-width="1.8" stroke-linecap="round"/>
+                
+                <!-- Maple leaves along bottom -->
+                <path class="leaf-green" transform="translate(150, 60) scale(0.8) rotate(25)" d="M 25 220 L 32 212 L 27 200 L 39 202 L 42 190 L 49 202 L 61 200 L 56 212 L 63 220 Z" />
+                <path class="leaf-red" transform="translate(350, 45) scale(0.9) rotate(-15)" d="M 25 220 L 32 212 L 27 200 L 39 202 L 42 190 L 49 202 L 61 200 L 56 212 L 63 220 Z" />
+                <path class="leaf-orange" transform="translate(620, 65) scale(0.8) rotate(45)" d="M 25 220 L 32 212 L 27 200 L 39 202 L 42 190 L 49 202 L 61 200 L 56 212 L 63 220 Z" />
+                <path class="leaf-yellow" transform="translate(850, 50) scale(0.9) rotate(-35)" d="M 25 220 L 32 212 L 27 200 L 39 202 L 42 190 L 49 202 L 61 200 L 56 212 L 63 220 Z" />
+                <path class="leaf-red" transform="translate(1020, 60) scale(0.85) rotate(10)" d="M 25 220 L 32 212 L 27 200 L 39 202 L 42 190 L 49 202 L 61 200 L 56 212 L 63 220 Z" />
+            </svg>
+        </div>
+
+        <div class="hero-content">
+            <div class="hero-card">
+                <!-- Header and Body use ONLY 2 types of text fonts -->
+                <h1 class="hero-title front-title-font">Srishti Agarwal</h1>
+                <p class="hero-intro front-body-font">
+                    Aspiring designer, ardent reader, puzzler, gamer.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. Bookshelf Section -->
+    <section class="section bookshelf-section" id="bookshelf-section">
+        <div class="section-decor decor-blue"></div>
+        <div class="bookshelf-header">
+            <h2 class="section-title safira-march-font">My Bookshelf</h2>
+            <p class="section-subtitle roache-font">A collection of stories that shaped my world</p>
+        </div>
+
+        <!-- The Bookshelf Container -->
+        <div class="bookshelf-container">
+            <div class="bookshelf" id="bookshelf">
+                <!-- Shelves dynamically created by script.js -->
+                <div class="shelf" id="shelf-1">
+                    <div class="shelf-plank"></div>
+                </div>
+                <div class="shelf" id="shelf-2">
+                    <div class="shelf-plank"></div>
+                </div>
+                <div class="shelf" id="shelf-3">
+                    <div class="shelf-plank"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Artistic Ancient Scroll - To Be Read Books -->
+        <div class="scroll-section-container">
+            <div class="ancient-scroll artistic-scroll">
+                <!-- Top cylinder handle -->
+                <div class="scroll-handle top-handle">
+                    <div class="handle-rod"></div>
+                    <div class="handle-bar"></div>
+                    <div class="handle-cap cap-left"></div>
+                    <div class="handle-cap cap-right"></div>
+                </div>
+                
+                <!-- Parchment sheet -->
+                <div class="scroll-parchment">
+                    <div class="scroll-inner-border">
+                        <h3 class="scroll-title roache-font">To Be Read Books</h3>
+                        
+                        <!-- Add Book Form -->
+                        <form id="add-tbr-form" class="scroll-form">
+                            <input type="text" id="tbr-input" class="safira-march-font" placeholder="Enter a new book title..." required>
+                            <button type="submit" class="scroll-btn safira-march-font">Add to List</button>
+                        </form>
+
+                        <!-- TBR List -->
+                        <ul class="tbr-list safira-march-font" id="tbr-list">
+                            <!-- TBR Books inserted dynamically -->
+                        </ul>
+                    </div>
+                </div>
+                
+                <!-- Bottom cylinder handle -->
+                <div class="scroll-handle bottom-handle">
+                    <div class="handle-rod"></div>
+                    <div class="handle-bar"></div>
+                    <div class="handle-cap cap-left"></div>
+                    <div class="handle-cap cap-right"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Button to go to next area -->
+        <div class="next-area-footer">
+            <a href="#crochet-section" class="next-area-btn safira-march-font">Proceed to Crochet & Embroidery →</a>
+        </div>
+    </section>
+
+    <!-- 3. Crochet & Embroidery Section -->
+    <section class="section crochet-section" id="crochet-section">
+        <!-- Floating Floral Backdrops -->
+        <div class="floral-bg">
+            <div class="flower-cluster corner-tl">
+                <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M50,50 C30,30 20,40 30,50 C20,60 30,70 50,50 Z" fill="#F4B4B6" opacity="0.8"/>
+                    <path d="M50,50 C70,30 80,40 70,50 C80,60 70,70 50,50 Z" fill="#F4B4B6" opacity="0.8"/>
+                    <path d="M50,50 C30,70 40,80 50,70 C60,80 70,70 50,50 Z" fill="#F19FA1" opacity="0.85"/>
+                    <path d="M50,50 C30,30 40,20 50,30 C60,20 70,30 50,50 Z" fill="#F19FA1" opacity="0.85"/>
+                    <circle cx="50" cy="50" r="8" fill="#F9D29F"/>
+                </svg>
+            </div>
+            <div class="flower-cluster corner-br">
+                <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M50,50 C30,30 20,40 30,50 C20,60 30,70 50,50 Z" fill="#F4B4B6" opacity="0.8"/>
+                    <path d="M50,50 C70,30 80,40 70,50 C80,60 70,70 50,50 Z" fill="#F4B4B6" opacity="0.8"/>
+                    <path d="M50,50 C30,70 40,80 50,70 C60,80 70,70 50,50 Z" fill="#F19FA1" opacity="0.85"/>
+                    <path d="M50,50 C30,30 40,20 50,30 C60,20 70,30 50,50 Z" fill="#F19FA1" opacity="0.85"/>
+                    <circle cx="50" cy="50" r="8" fill="#F9D29F"/>
+                </svg>
+            </div>
+        </div>
+
+        <div class="crochet-header">
+            <h2 class="section-title raks-font">Crochet & Embroidery</h2>
+            <p class="section-subtitle beckan-font">Crafting dreams, stitch by stitch</p>
+        </div>
+
+        <div class="crochet-container">
+            <!-- Add Project Form Card -->
+            <div class="crochet-card add-project-card">
+                <h3 class="card-title paradiso-font">Start a New Project</h3>
+                <form id="add-project-form" class="project-form">
+                    <div class="form-row">
+                        <div class="form-group flex-2">
+                            <label class="beckan-font">Project Name</label>
+                            <input type="text" id="project-name" class="beckan-font" placeholder="e.g. Lavender Cardigan..." required>
+                        </div>
+                        <div class="form-group flex-1">
+                            <label class="beckan-font">Craft Type</label>
+                            <select id="project-type" class="beckan-font">
+                                <option value="crochet">Crochet</option>
+                                <option value="embroidery">Embroidery</option>
+                            </select>
+                        </div>
+                    </div>
+                    <!-- New input for Yarn/Thread Amount -->
+                    <div class="form-group">
+                        <label class="beckan-font">Yarn / Thread Amount Available</label>
+                        <input type="text" id="project-yarn" class="beckan-font" placeholder="e.g. 3 skeins (100g each) / 200m thread..." required>
+                    </div>
+                    <button type="submit" class="project-btn raks-font">Log Craft Project</button>
+                </form>
+            </div>
+
+            <!-- Dashboard columns -->
+            <div class="projects-dashboard">
+                <!-- Column 1: Active Plans -->
+                <div class="project-column active-column">
+                    <h3 class="column-title raks-font">In Progress & Ideas</h3>
+                    <div class="project-list" id="active-projects-list">
+                        <!-- Loaded dynamically -->
+                    </div>
+                </div>
+
+                <!-- Column 2: Finished items -->
+                <div class="project-column finished-column">
+                    <h3 class="column-title raks-font">Completed Masterpieces</h3>
+                    <div class="project-list" id="finished-projects-list">
+                        <!-- Loaded dynamically -->
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Button to go to next area -->
+        <div class="next-area-footer">
+            <a href="#creative-section" class="next-area-btn raks-font">Proceed to Creative Works →</a>
+        </div>
+    </section>
+
+    <!-- 4. Creative Works Section -->
+    <section class="section creative-section" id="creative-section">
+        <!-- Floating watercolor shapes -->
+        <div class="watercolor-blobs">
+            <div class="blob blob-1"></div>
+            <div class="blob blob-2"></div>
+            <div class="blob blob-3"></div>
+        </div>
+
+        <div class="creative-header">
+            <h2 class="section-title raks-font">Creative Works</h2>
+            <p class="section-subtitle beckan-font">A curated gallery of my artistic explorations</p>
+        </div>
+
+        <div class="creative-container">
+            <!-- Folders Grid -->
+            <div class="folders-grid" id="folders-grid">
+                <!-- Folders generated dynamically with CSS shapes -->
+                <div class="folder-wrapper" onclick="openFolder('oil-pastel')">
+                    <div class="folder folder-purple-1">
+                        <div class="folder-tab raks-font">Art</div>
+                        <div class="folder-front">
+                            <span class="folder-name raks-font">Oil Pastel</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="folder-wrapper" onclick="openFolder('digital-art')">
+                    <div class="folder folder-purple-2">
+                        <div class="folder-tab raks-font">Art</div>
+                        <div class="folder-front">
+                            <span class="folder-name raks-font">Digital Art</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="folder-wrapper" onclick="openFolder('acrylic-painting')">
+                    <div class="folder folder-purple-3">
+                        <div class="folder-tab raks-font">Art</div>
+                        <div class="folder-front">
+                            <span class="folder-name raks-font">Acrylic Painting</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="folder-wrapper" onclick="openFolder('colorpencils')">
+                    <div class="folder folder-purple-4">
+                        <div class="folder-tab raks-font">Art</div>
+                        <div class="folder-front">
+                            <span class="folder-name raks-font">Colorpencils</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="folder-wrapper" onclick="openFolder('alcohol-markers')">
+                    <div class="folder folder-purple-5">
+                        <div class="folder-tab raks-font">Art</div>
+                        <div class="folder-front">
+                            <span class="folder-name raks-font">Alcohol Markers</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="folder-wrapper" onclick="openFolder('sketching')">
+                    <div class="folder folder-purple-6">
+                        <div class="folder-tab raks-font">Art</div>
+                        <div class="folder-front">
+                            <span class="folder-name raks-font">Sketching</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Button to go to next area -->
+        <div class="next-area-footer">
+            <a href="#todo-section" class="next-area-btn paradiso-font">Proceed to Silver Garden To-Do →</a>
+        </div>
+    </section>
+
+    <!-- 5. To Do List Section in Silver Gardens -->
+    <section class="section todo-section" id="todo-section">
+        <!-- Fairy golden lights hanging from top -->
+        <div class="fairy-lights-container">
+            <svg class="wire-svg" viewBox="0 0 1000 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M0,10 Q125,50 250,15 T500,20 T750,15 T1000,10" stroke="#222" stroke-width="1.2"/>
+            </svg>
+            <div class="fairy-light" style="left: 10%; top: 20px;"></div>
+            <div class="fairy-light" style="left: 22%; top: 32px;"></div>
+            <div class="fairy-light" style="left: 35%; top: 25px;"></div>
+            <div class="fairy-light" style="left: 48%; top: 22px;"></div>
+            <div class="fairy-light" style="left: 62%; top: 26px;"></div>
+            <div class="fairy-light" style="left: 74%; top: 23px;"></div>
+            <div class="fairy-light" style="left: 88%; top: 24px;"></div>
+        </div>
+
+        <div class="todo-header-container">
+            <!-- Header title is written above the light patch -->
+            <h2 class="todo-title-header raks-font">To Do List</h2>
+            <p class="todo-subtitle-header beckan-font">in silver gardens</p>
+        </div>
+
+        <div class="todo-wrapper">
+            <!-- Light patch of the background color in the middle -->
+            <div class="todo-light-patch">
+                
+                <!-- Add Task Form -->
+                <form id="add-todo-form" class="todo-form">
+                    <input type="text" id="todo-input" class="beckan-font" placeholder="Enter a new garden task..." required>
+                    <button type="submit" class="todo-btn raks-font">Add</button>
+                </form>
+
+                <!-- Tasks list -->
+                <ul class="todo-list beckan-font" id="todo-list">
+                    <!-- Tasks populated dynamically -->
+                </ul>
+            </div>
+        </div>
+
+        <!-- Scroll back to top -->
+        <div class="next-area-footer">
+            <a href="#hero-section" class="next-area-btn raks-font">Back to Top ↑</a>
+        </div>
+    </section>
+
+    <!-- 6. Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p class="liber-fogie-font">designed & crafted with love by srishti</p>
+            <p class="copyright">&copy; 2026 Srishti Agarwal. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- MODAL 1: Book Detail Modal -->
+    <div class="modal" id="book-modal">
+        <div class="modal-overlay" onclick="closeBookModal()"></div>
+        <div class="modal-content book-modal-content">
+            <button class="modal-close" onclick="closeBookModal()">&times;</button>
+            <div class="book-detail-wrapper">
+                <div class="book-detail-cover" id="modal-book-cover">
+                    <!-- Dynamic cover art -->
+                </div>
+                <div class="book-detail-info">
+                    <h3 class="modal-book-title safira-march-font" id="modal-book-title">Book Title</h3>
+                    <p class="modal-book-author safira-march-font" id="modal-book-author">by Unknown Author</p>
+                    <div class="modal-book-rating" id="modal-book-rating">
+                        <!-- Stars -->
+                    </div>
+                    <div class="modal-book-status badge" id="modal-book-status">Read</div>
+                    <p class="modal-book-desc roache-font" id="modal-book-desc">
+                        No description provided.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- MODAL 2: Star Rating Modal -->
+    <div class="modal" id="rating-modal">
+        <div class="modal-overlay" onclick="closeRatingModal()"></div>
+        <div class="modal-content rating-modal-content">
+            <h3 class="modal-title safira-march-font">Finish Reading Book</h3>
+            <p class="modal-subtitle roache-font" id="rating-book-name">How would you rate this book?</p>
+            
+            <form id="rating-form">
+                <!-- Star Rating Field -->
+                <div class="star-rating-input">
+                    <input type="radio" id="star5" name="rating" value="5" /><label for="star5" title="5 stars">&#9733;</label>
+                    <input type="radio" id="star4" name="rating" value="4" /><label for="star4" title="4 stars">&#9733;</label>
+                    <input type="radio" id="star3" name="rating" value="3" /><label for="star3" title="3 stars">&#9733;</label>
+                    <input type="radio" id="star2" name="rating" value="2" /><label for="star2" title="2 stars">&#9733;</label>
+                    <input type="radio" id="star1" name="rating" value="1" required /><label for="star1" title="1 star">&#9733;</label>
+                </div>
+                
+                <div class="form-group">
+                    <label class="safira-march-font">Brief Thoughts / Review</label>
+                    <textarea id="rating-review" class="roache-font" placeholder="Write a sentence or two about this book..." rows="3"></textarea>
+                </div>
+                
+                <div class="rating-modal-buttons">
+                    <button type="button" class="btn-cancel roache-font" onclick="closeRatingModal()">Cancel</button>
+                    <button type="submit" class="btn-submit safira-march-font">Add to Shelf</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- MODAL 3: Creative Folder Content Modal -->
+    <div class="modal" id="folder-modal">
+        <div class="modal-overlay" onclick="closeFolderModal()"></div>
+        <div class="modal-content folder-modal-content">
+            <button class="modal-close" onclick="closeFolderModal()">&times;</button>
+            <h3 class="modal-title raks-font" id="folder-modal-title">Folder Name</h3>
+            <p class="modal-subtitle beckan-font">My art pieces & creations</p>
+
+            <div class="folder-modal-body">
+                <!-- Add Artwork Form -->
+                <div class="add-artwork-container">
+                    <h4 class="form-section-title raks-font">Add New Art Piece</h4>
+                    <form id="add-art-form" class="art-form">
+                        <div class="form-group">
+                            <label class="beckan-font">Artwork Title</label>
+                            <input type="text" id="art-title" class="beckan-font" placeholder="e.g. Sunset Glow..." required>
+                        </div>
+                        <div class="form-group">
+                            <label class="beckan-font">Image URL (leave blank for vintage cover)</label>
+                            <input type="url" id="art-url" class="beckan-font" placeholder="https://example.com/image.jpg">
+                        </div>
+                        <div class="form-group">
+                            <label class="beckan-font">How easy was it to make?</label>
+                            <input type="text" id="art-easiness" class="beckan-font" placeholder="e.g. Pretty easy, took 20 mins / Challenging but fun..." required>
+                        </div>
+                        <button type="submit" class="project-btn raks-font">Add to Folder</button>
+                    </form>
+                </div>
+
+                <!-- Gallery Shelf -->
+                <div class="artwork-gallery" id="artwork-gallery">
+                    <!-- Artwork cards populated dynamically -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
